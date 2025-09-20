@@ -1,8 +1,9 @@
 apiVersion: v1
 kind: Pod
-metadata:
   name: misbehaving-pod
 spec:
-  containers:
+  containersfsfs:
   - image: httpd:235
-    name: http-server
+    name: http-servesslflfr
+  -sf
+  sf

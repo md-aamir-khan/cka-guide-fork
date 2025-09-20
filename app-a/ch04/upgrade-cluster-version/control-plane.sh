@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -eE
 
 POD_CIDR=$1
 API_ADV_ADDRESS=$2
